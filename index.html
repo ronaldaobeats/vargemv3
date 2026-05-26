@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0E0E0D">
+<meta name="description" content="Lote premiado do Cerrado Mineiro. 89,82 SCA · 2º lugar no Concurso do Cerrado. Fermentação induzida, Paraíso MG2, 1.168 m. Acesso antecipado + receita Lucca Lab.">
+<title>Premiado · Cerrado Mineiro — Lucca Cafés Especiais</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..600,0..100;1,9..144,300..600,0..100&family=Inter+Tight:wght@300;400;500&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="progress" id="progress"></div>
+
+<nav class="nav" id="nav">
+  <a href="https://luccacafesespeciais.com.br/cafes/" class="nav-brand">Lucca Cafés Especiais</a>
+  <a href="#reserva" class="nav-cta">Entrar na lista</a>
+</nav>
+
+<!-- ═══════════════════════════════════════════
+     HERO
+     ═══════════════════════════════════════════ -->
+<div class="hero-wrap" id="hero-wrap">
+  <section class="hero" id="hero">
+    <div class="hero-bg" aria-hidden="true">
+      <div class="hero-bg-inner"></div>
+    </div>
+    <div class="hero-inner">
+      <div class="hero-eyebrow">
+        
+        <span>Campos Altos, Cerrado Mineiro</span>
+      </div>
+      <h1>
+        <span class="line l1"><span class="word"><span>Ele chegou ao pódio.</span></span></span>
+        <span class="line l2"><span class="word"><span><em>Não por acaso.</em></span></span></span>
+      </h1>
+      <div class="hero-foot">
+        <p class="hero-sub">
+          Fermentação induzida<br>trabalhando para o mesmo resultado:
+          <strong>xícara com assinatura.</strong>
+        </p>
+        <p class="hero-meta">
+          <strong>Lucca Lab</strong><br><br>
+          <span id="hero-clock"></span>
+        </p>
+      </div>
+    </div>
+    <div class="scroll-cue" aria-hidden="true"></div>
+  </section>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     MANIFESTO — 5 ATOS
+     ═══════════════════════════════════════════ -->
+<section class="manifesto-scrolly" id="manifesto" data-stage="0">
+  <div class="manifesto-rail">
+    <div class="manifesto-stage" id="manifesto-stage">
+
+      <!-- ── Backgrounds ── -->
+      <div class="stage-bg-stack" aria-hidden="true">
+        <div class="stage-img is-active" data-bg="0"></div>
+        <div class="stage-img" data-bg="1"></div>
+        <div class="stage-img" data-bg="2"></div>
+        <div class="stage-img" data-bg="3"></div>
+        <div class="stage-img" data-bg="4"></div>
+      </div>
+      <div class="stage-overlay" aria-hidden="true"></div>
+      <div class="stage-grain"   aria-hidden="true"></div>
+
+      <!-- ── Label lateral desktop (ato atual) ── -->
+      <div class="stage-act" aria-hidden="true">
+        <span>Ato <strong id="stage-current">01</strong> / 05</span>
+      </div>
+
+      <!-- ── Barra lateral desktop ── -->
+      <div class="stage-meta" aria-hidden="true">
+        <span class="stage-num" id="stage-num">01</span>
+        <span class="stage-bar"><span id="stage-bar-fill"></span></span>
+        <span class="stage-total">05</span>
+      </div>
+
+      <!-- ── Contador central mobile ── -->
+      <div class="manifesto-counter-mobile" id="manifestoCounterMobile" aria-hidden="true">
+        <span class="cur">01</span>
+        <span class="sep"></span>
+        <span class="tot">05</span>
+      </div>
+
+      <!-- ── Versos (track horizontal) ── -->
+      <div class="stage-verses">
+        <div class="verses-track" id="verses-track">
+
+          <!-- ATO 1 — Contexto -->
+          <div class="verse v1 active" data-idx="0">
+            <p><span class="drop">O</span> Cerrado Mineiro é conhecido<br>pela consistência dos seus lotes.</p>
+            <p class="small">Este foi além. Chamou atenção pela precisão.</p>
+          </div>
+
+          <!-- ATO 2 — Construção -->
+          <div class="verse v2" data-idx="1">
+            <p>
+              <strong>Mais profundidade.</strong>
+              <strong>Mais textura.</strong>
+              <strong>Mais clareza.</strong>
+            </p>
+            <p class="small">Complexidade construída com calma.</p>
+          </div>
+
+          <!-- ATO 3 — Diferenciação -->
+          <div class="verse v3" data-idx="2">
+           <p>Intensidade sem direção<br>é excesso.</p>
+<p>Este encontrou <em>equilíbrio.</em></p>
+            <p class="small">Processo como escolha técnica, não como efeito</p>
+          </div>
+
+          <!-- ATO 4 — Prova -->
+          <div class="verse v4" data-idx="3">
+            <p>
+              <span class="word-row">2º lugar no Concurso do Cerrado.</span>
+              <span class="word-row"><em>Categoria Fermentado.</em></span>
+            </p>
+          </div>
+
+          <!-- ATO 5 — Convite -->
+          <div class="verse v5" data-idx="4">
+            <p>Antes da abertura pública,<br><em>ele chega primeiro pra quem entra na lista.</em></p>
+            <p class="small">Origem completa e link direto</p>
+            <p class="signature">Lucca Lab</p>
+          </div>
+
+        </div><!-- /verses-track -->
+      </div><!-- /stage-verses -->
+
+      <!-- ══════════════════════════════════════
+           INDICADORES DE PROGRESSO (mobile-first)
+           ══════════════════════════════════════ -->
+
+      <!-- Dots + seta "role para avançar" -->
+      <div class="manifesto-progress" id="manifestoProgress" aria-hidden="true">
+
+        <div class="manifesto-dots" id="manifestoDots">
+          <span class="manifesto-dot active" data-dot="0"></span>
+          <span class="manifesto-dot"        data-dot="1"></span>
+          <span class="manifesto-dot"        data-dot="2"></span>
+          <span class="manifesto-dot"        data-dot="3"></span>
+          <span class="manifesto-dot"        data-dot="4"></span>
+        </div>
+
+        <div class="manifesto-scroll-cue">
+          <span class="manifesto-scroll-cue-label">role para avançar</span>
+          <span class="manifesto-scroll-cue-arrow" aria-hidden="true"></span>
+        </div>
+
+      </div><!-- /manifesto-progress -->
+
+      <!-- Hint de scroll (aparece 1 vez em touch) -->
+      <div class="swipe-hint" id="swipeHint" aria-hidden="true">
+        <div class="swipe-hand">
+          <div class="swipe-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none"
+                 viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+            </svg>
+          </div>
+          <span class="swipe-label">role para ver mais</span>
+        </div>
+      </div><!-- /swipe-hint -->
+
+    </div><!-- /manifesto-stage -->
+  </div><!-- /manifesto-rail -->
+</section>
+
+<!-- ═══════════════════════════════════════════
+     RECEITA
+     ═══════════════════════════════════════════ -->
+<section class="recipe">
+  <div class="recipe-inner">
+    <p class="sec-index reveal">/ Lucca Lab · A receita</p>
+    <h2 class="recipe-headline reveal">
+      A fermentação amplia.<br>A extração <em>revela.</em>
+    </h2>
+    <p class="recipe-lede reveal">
+      Fermentação induzida cria complexidade — mas também cobra leitura fina.
+      Moagem, temperatura e ritmo precisam trabalhar juntos pra que a xícara
+      mostre o que o processo construiu. Por isso desenvolvemos uma receita
+      exclusiva de extração — pensada pra revelar este lote com
+      <em>equilíbrio, definição e profundidade.</em>
+    </p>
+    <a href="#reserva" class="recipe-cta reveal">
+      Saiba Mais
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"/>
+      </svg>
+    </a>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     LOCK SCREEN + DOSSIÊ
+     ═══════════════════════════════════════════ -->
+<section class="cafe-section" id="cafe-section">
+
+  <!-- LOCK -->
+  <div class="lock-screen" id="lock-screen">
+    <div class="lock-bg" aria-hidden="true"></div>
+    <div class="lock-sweep" aria-hidden="true"></div>
+
+    <div class="lock-body">
+      <div class="lock-icon-wrap" aria-hidden="true">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round"
+                d="M16.5 10.5V6.75a4.5 4.5 0 1 0-9 0v3.75m-.75 11.25h10.5a2.25 2.25 0 0 0 2.25-2.25v-6.75a2.25 2.25 0 0 0-2.25-2.25H6.75a2.25 2.25 0 0 0-2.25 2.25v6.75a2.25 2.25 0 0 0 2.25 2.25Z"/>
+        </svg>
+      </div>
+      <p class="lock-eyebrow">
+        <span class="lock-dot" aria-hidden="true"></span>
+        Acesso antecipado
+      </p>
+      <h2 class="lock-headline">
+        Este lote foi reconhecido<br><em>antes de chegar à página.</em>
+      </h2>
+      <p class="lock-sub">
+        Produtor, ficha completa, premiação e receita de extração são revelados
+        primeiro pra quem entra na lista.
+      </p>
+      <a href="#reserva" class="lock-cta">
+        Quero acesso antecipado
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"/>
+        </svg>
+      </a>
+    </div>
+
+    <div class="lock-hint-bar" aria-hidden="true">
+      <span>Dossiê restrito</span>
+      <div class="lock-hint-line"></div>
+    </div>
+  </div><!-- /lock-screen -->
+
+  <!-- DOSSIÊ -->
+  <div class="dossier" id="dossier">
+    <div class="dossier-top">
+      <div class="left">
+        <span class="dot-terra" aria-hidden="true"></span>
+        <span>Dossiê do lote</span>
+      </div>
+      <div class="right">Lucca Lab · Campos Altos, MG</div>
+    </div>
+
+    <div class="dossier-grid">
+
+      <!-- Foto -->
+      <div class="dossier-photo" aria-label="Fazenda Vargem Grande e Pinheiros">
+        <span class="dossier-photo-stamp">Faz. Vargem Grande e Pinheiros</span>
+        <span class="dossier-photo-tag">1.168 m · Cerrado Mineiro · MG</span>
+      </div>
+
+      <div class="dossier-content">
+
+        <!-- PRODUTOR -->
+        <div class="dossier-producer">
+          <p class="dossier-producer-eyebrow">Quem cultivou</p>
+          <h3 class="dossier-producer-name">Marcelo Assis<br><em>Nogueira.</em></h3>
+          <p class="dossier-producer-quote">
+            Na Fazenda Vargem Grande e Pinheiros, dentro da
+            M&amp;F Coffee — Bioma Café, Marcelo conduz cada etapa
+            com controle e intenção. A fermentação induzida não
+            entra como tendência: entra como <em>decisão de xícara.</em>
+            <span class="quote-credit">
+              O resultado é um café que foi reconhecido dentro do
+              próprio Cerrado — por aquilo que entregou na mesa
+              de avaliação.
+            </span>
+          </p>
+        </div>
+
+        <!-- DESTAQUES DO LOTE -->
+        <div class="dossier-notas">
+          <p class="dossier-section-label">O que faz este lote chamar atenção</p>
+          <div class="notas-display">
+            <div class="nota-hero">
+              <span class="nota-hero-mark">01 ·</span>
+              <span class="nota-hero-name">89,82 pontos SCA</span>
+            </div>
+            <div class="notas-supporting">
+              <div class="nota-line">
+                <span class="nota-line-num">02</span>
+                <span class="nota-line-name">2º lugar</span>
+                <span class="nota-line-meta">Concurso do Cerrado · categoria Fermentado</span>
+              </div>
+              <div class="nota-line">
+                <span class="nota-line-num">03</span>
+                <span class="nota-line-name">Paraíso MG2</span>
+                <span class="nota-line-meta">Variedade de alta complexidade</span>
+              </div>
+              <div class="nota-line">
+                <span class="nota-line-num">04</span>
+                <span class="nota-line-name">Fermentação induzida</span>
+                <span class="nota-line-meta">Processo controlado · expressão precisa</span>
+              </div>
+              <div class="nota-line">
+                <span class="nota-line-num">05</span>
+                <span class="nota-line-name">1.168 metros</span>
+                <span class="nota-line-meta">Altitude · Campos Altos, MG</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SENSORIAL -->
+        <div class="dossier-notas dossier-sensorial">
+          <p class="dossier-section-label">Na xícara</p>
+          <div class="notas-display">
+            <div class="nota-hero">
+              <span class="nota-hero-name">Morango - Maracujá doce -  Suculento</span>
+            </div>
+            <div class="notas-supporting">
+              <div class="nota-line">
+                <span class="nota-line-meta">Doce, brilhante, com final suculento.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- FICHA TÉCNICA -->
+        <div class="dossier-specs">
+          <p class="dossier-section-label">Ficha técnica</p>
+          <div class="dossier-specs-grid">
+            <div class="spec-cell">
+              <div class="spec-cell-label">Produtor</div>
+              <div class="spec-cell-value">Marcelo Assis Nogueira</div>
+            </div>
+            <div class="spec-cell">
+              <div class="spec-cell-label">Propriedade</div>
+              <div class="spec-cell-value"><em>M&amp;F Coffee — Bioma Café</em></div>
+            </div>
+            <div class="spec-cell">
+              <div class="spec-cell-label">Fazenda</div>
+              <div class="spec-cell-value">Vargem Grande e Pinheiros</div>
+            </div>
+            <div class="spec-cell">
+              <div class="spec-cell-label">Região</div>
+              <div class="spec-cell-value"><em>Cerrado Mineiro</em></div>
+            </div>
+            <div class="spec-cell">
+              <div class="spec-cell-label">Município</div>
+              <div class="spec-cell-value">Campos Altos, MG</div>
+            </div>
+            <div class="spec-cell">
+              <div class="spec-cell-label">Altitude</div>
+              <div class="spec-cell-value">1.168 m</div>
+            </div>
+            <div class="spec-cell">
+              <div class="spec-cell-label">Variedade</div>
+              <div class="spec-cell-value">Paraíso MG2</div>
+            </div>
+            <div class="spec-cell">
+              <div class="spec-cell-label">Processo</div>
+              <div class="spec-cell-value"><em>Fermentação Induzida</em></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SCORE -->
+        <div class="dossier-score">
+          <span class="dossier-score-num">89,82</span>
+          <div class="dossier-score-right">
+            <p class="dossier-score-label">/100 pontos SCA</p>
+            <p class="dossier-score-note">2º lugar · Concurso do Cerrado · categoria Fermentado</p>
+          </div>
+        </div>
+
+      </div><!-- /dossier-content -->
+    </div><!-- /dossier-grid -->
+  </div><!-- /dossier -->
+
+</section>
+
+<!-- ═══════════════════════════════════════════
+     FORMULÁRIO
+     ═══════════════════════════════════════════ -->
+<section class="form-section" id="reserva">
+  <div class="form-inner">
+
+    <div class="form-left">
+      <p class="form-eyebrow reveal">
+        <span class="pulse" aria-hidden="true"></span>
+        Lista prioritária
+      </p>
+      <h2 class="reveal">Receba este lote<br><em>antes da abertura.</em></h2>
+      <p class="reveal">
+        Por WhatsApp e e-mail, você recebe primeiro a história completa,
+        a receita de extração e o link direto deste lote do Cerrado Mineiro.
+        Sem fila, sem disputa, sem spam.
+      </p>
+      <ul class="form-list reveal-stagger">
+        <li><strong>Receita Lucca Lab</strong> pensada pra este lote específico</li>
+        <li><strong>Dossiê completo</strong> — produtor, processo, pontuação e premiação</li>
+        <li><strong>Link prioritário</strong> antes da página pública</li>
+      </ul>
+    </div>
+
+    <div class="form-card reveal">
+      <div class="field">
+        <label for="nome">Nome</label>
+        <input type="text" id="nome" placeholder="Como devemos te chamar" autocomplete="name">
+      </div>
+      <div class="field">
+        <label for="email">E-mail</label>
+        <input type="email" id="email" placeholder="seu@email.com" autocomplete="email">
+      </div>
+      <div class="field">
+        <label for="whatsapp">WhatsApp</label>
+        <input type="tel" id="whatsapp" placeholder="(00) 00000-0000" autocomplete="tel" inputmode="numeric">
+        <span class="field-hint">Avisamos antes da abertura. Nada além disso.</span>
+      </div>
+      <button class="submit" id="submit-btn" type="button">
+        Entrar na lista antecipada
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"/>
+        </svg>
+      </button>
+      <p class="form-fine">Acesso gratuito · Cancela quando quiser</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     FOOTER
+     ═══════════════════════════════════════════ -->
+<footer>
+  <div class="foot">
+    <span class="foot-brand">Lucca Cafés Especiais</span>
+    <span class="foot-meta">O Maior Garimpo de Cafés Especiais do Brasil</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
